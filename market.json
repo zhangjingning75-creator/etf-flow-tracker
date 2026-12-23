@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 19:51 UTC",
+  "updated_at": "2026-12-23 19:30 UTC",
   "btc": [
     {
       "date": "2026-09-24",
@@ -327,11 +327,6 @@
     }
   ],
   "fear_greed": [
-    {
-      "date": "2026-09-24",
-      "value": 71,
-      "label": "Greed"
-    },
     {
       "date": "2026-09-25",
       "value": 71,
@@ -775,6 +770,11 @@
     {
       "date": "2026-12-22",
       "value": 12,
+      "label": "Extreme Fear"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 10,
       "label": "Extreme Fear"
     }
   ]
